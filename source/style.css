@@ -366,7 +366,7 @@ body {
     display: block;
     width: 218px;
     height: 52px;
-    margin: 36px auto 0;
+    margin: 36px auto 0 auto;
     border: 1px solid rgba(0, 0, 0, 0.1);
     border-radius: 62px;
     background-color: #ffffff;
@@ -404,6 +404,88 @@ body {
     font-size: 12px;
     color: #FF3333;
     background-color: #FFECEC;
-    padding: 4px 8px;
     border-radius: 20px;
+}
+
+.dress_style {
+    margin: 0 auto;
+    width: 1239px;
+    padding: 70px 64px;
+    background-color: #F0F0F0;
+}
+
+.dress_style .section_title {
+    font-family: 'Integral CF', sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+.style_grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.style_row {
+    display: flex;
+    gap: 20px;
+}
+
+.style_card {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border-radius: 0px;
+    background-color: #ffffff;
+    text-decoration: none;
+}
+
+.style_card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.casual, .gym {
+    width: 407px;
+}
+
+.formal, .party {
+    width: 684px;
+}
+
+.style_card h3 {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    font-family: sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: #000000;
+}
+
+.review_title{
+    font-family: 'Integral CF', sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+}
+.review .review_header {
+    margin-top: 80px;
+    display: flex;
+    justify-content: space-between;
+}
+.arrow{
+    display: flex;
+    gap: 16px;
+} 
+
+.arrow span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 24px;
+    width: 24px;
 }
